@@ -1,0 +1,12 @@
+<resources>
+    <declare-styleable name="PriorityBadgeView">
+        <attr name="priorityLevel" format="integer" />
+    </declare-styleable>
+
+    <declare-styleable name="ProgressBarView">
+        <attr name="completedCount" format="integer" />
+        <attr name="totalCount" format="integer" />
+        <attr name="showPercent" format="boolean" />
+    </declare-styleable>
+</resources>
+

@@ -1,0 +1,17 @@
+<resources>
+    <color name="purple_200">#BB86FC</color>
+    <color name="purple_500">#6200EE</color>
+    <color name="purple_700">#3700B3</color>
+    <color name="teal_200">#03DAC5</color>
+    <color name="teal_700">#018786</color>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="priority_low">#4CAF50</color>
+    <color name="priority_medium">#FFC107</color>
+    <color name="priority_high">#F44336</color>
+    <color name="done_background">#E0E0E0</color>
+    <color name="not_done_background">#FFFFFF</color>
+    <color name="divider">#DDDDDD</color>
+    <color name="ic_launcher_background">#6200EE</color>
+</resources>
+
